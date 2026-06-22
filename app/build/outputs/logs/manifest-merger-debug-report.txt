@@ -1,0 +1,571 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:2:1-47:12
+INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:2:1-47:12
+MERGED from [androidx.databinding:viewbinding:8.3.2] /home/smile/.gradle/caches/transforms-4/e41446a5553c4a41f255884ce2cdad5b/transformed/jetified-viewbinding-8.3.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-video:1.3.4] /home/smile/.gradle/caches/transforms-4/ab151fe3a5fa2b02a2acb32f8742483a/transformed/jetified-camera-video-1.3.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-view:1.3.4] /home/smile/.gradle/caches/transforms-4/32417740115e2809bafcc96f22cfb1aa/transformed/jetified-camera-view-1.3.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] /home/smile/.gradle/caches/transforms-4/3ea912e9a3f7786cb11dd8ed62d62da3/transformed/jetified-camera-lifecycle-1.3.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.3.4] /home/smile/.gradle/caches/transforms-4/e7579b7a170e3635cbf9da5db593f945/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:17:1-36:12
+MERGED from [com.google.android.material:material:1.12.0] /home/smile/.gradle/caches/transforms-4/2bbfecf26a4cdbd64a2503844f6fec34/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/smile/.gradle/caches/transforms-4/60115bed8ac82bdc3bcf249503df4a09/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/smile/.gradle/caches/transforms-4/59cfed9065616eebf848206912a1b54e/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/smile/.gradle/caches/transforms-4/8cb1cffd669f907fc490cf79357021e2/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/smile/.gradle/caches/transforms-4/2b6e334c4a7439dd683c860f7adc5402/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.0] /home/smile/.gradle/caches/transforms-4/d90e391e51cb53b7f5d90b898850dce8/transformed/jetified-play-services-mlkit-text-recognition-19.0.0/AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] /home/smile/.gradle/caches/transforms-4/d3924aa84bb1bc8445462020acf175c4/transformed/jetified-play-services-mlkit-text-recognition-common-19.0.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/smile/.gradle/caches/transforms-4/1cd58120d70823219057d03eb33165cb/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/smile/.gradle/caches/transforms-4/02d296a32fd1e53566a4d62c7b321fd9/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.mlkit:vision-interfaces:16.2.0] /home/smile/.gradle/caches/transforms-4/4fe0a0187e656480b448937422bd177d/transformed/jetified-vision-interfaces-16.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /home/smile/.gradle/caches/transforms-4/07cc5232b6908e7be2b28567f969f507/transformed/jetified-play-services-tasks-18.0.2/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /home/smile/.gradle/caches/transforms-4/b316f4a099e677d9c05aa15887ad10c7/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.5.4] /home/smile/.gradle/caches/transforms-4/cdd21f7c58ab0617af64de2dc4916573/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/smile/.gradle/caches/transforms-4/a084b1217b0734cc9192cb36e19546cf/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.activity:activity:1.8.0] /home/smile/.gradle/caches/transforms-4/98e620f3969f9c50843ea26e7264b2b0/transformed/jetified-activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /home/smile/.gradle/caches/transforms-4/a7d8d44b19786737a4eddcdbd01477dd/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/smile/.gradle/caches/transforms-4/19f370b9f0843724b3744db3dee1963f/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/smile/.gradle/caches/transforms-4/26624347109e273ee8a5ce5f3b441b6f/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /home/smile/.gradle/caches/transforms-4/1a1a6e5658a432de351dbe43ba11625c/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/smile/.gradle/caches/transforms-4/047a3ee85b9a27751a4c558a9a55626a/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/smile/.gradle/caches/transforms-4/c97ff0c94f39f9286e537ee16dae2918/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/smile/.gradle/caches/transforms-4/1a7d0f2b9c8c6709bae10d337255849a/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/smile/.gradle/caches/transforms-4/9c930bb34ef2c5970636cbb839ffd4f8/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/smile/.gradle/caches/transforms-4/b6bc61d428ea67c6444c535f9813eb24/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/smile/.gradle/caches/transforms-4/45e25018a9922164e73496574d2d6895/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/smile/.gradle/caches/transforms-4/a70605bf3aeccfb2af249447cb25946b/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /home/smile/.gradle/caches/transforms-4/cbaaa9967793dbbb908e9c81485da103/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/smile/.gradle/caches/transforms-4/bba0cc786859ea5a98b6b40b5a5b8fb3/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.2] /home/smile/.gradle/caches/transforms-4/c877ac5427096b87a441db803fc69f7f/transformed/lifecycle-viewmodel-2.8.2/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.2] /home/smile/.gradle/caches/transforms-4/8f6e02c11ccf9bc98f7a9bc014fc56d1/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.2] /home/smile/.gradle/caches/transforms-4/e85f41b6de1dd5f92242aa126a021541/transformed/jetified-lifecycle-livedata-core-ktx-2.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.2] /home/smile/.gradle/caches/transforms-4/a588d64f25d432b7e506c4376e9b3c24/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.2] /home/smile/.gradle/caches/transforms-4/7112885cfcd74fb5d8c23b1801039002/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.2] /home/smile/.gradle/caches/transforms-4/c474fe68a3a4d72b5dd8e4babc1884c9/transformed/jetified-lifecycle-process-2.8.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.2] /home/smile/.gradle/caches/transforms-4/2b58c161e6d3e97d6e5c755dff565f70/transformed/lifecycle-livedata-core-2.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.2] /home/smile/.gradle/caches/transforms-4/ff9982fffafe853f3a3b83a4d6be43df/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.2] /home/smile/.gradle/caches/transforms-4/6138f6af410ad37caa37a8f813b257f3/transformed/lifecycle-livedata-2.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/smile/.gradle/caches/transforms-4/64eec7073e74ef91746a7b42b0954ba8/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mediapipe:tasks-vision:0.10.14] /home/smile/.gradle/caches/transforms-4/d6937b651e050e023127a647f83a099f/transformed/jetified-tasks-vision-0.10.14/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/smile/.gradle/caches/transforms-4/4c3c0ff2d769ed4964db8492eb4b107c/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/smile/.gradle/caches/transforms-4/556846f7a419e7b8fa806a9efc68737b/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.mediapipe:tasks-core:0.10.14] /home/smile/.gradle/caches/transforms-4/127e5e74cb28110b19efcb05f879aef1/transformed/jetified-tasks-core-0.10.14/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:3.0.0] /home/smile/.gradle/caches/transforms-4/d6c25baf88f190fab8a81bd2e301d6a9/transformed/jetified-transport-api-3.0.0/AndroidManifest.xml:15:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] /home/smile/.gradle/caches/transforms-4/99771f07a39d3908c50df975711c63a6/transformed/exifinterface-1.3.2/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/smile/.gradle/caches/transforms-4/b504f499dde36a0f1761d70f99697d4b/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/smile/.gradle/caches/transforms-4/ed2c1c216d9d5d503effbaa783ccd82f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/smile/.gradle/caches/transforms-4/9b1137ee530b2ec57888bb12abf9aac8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/smile/.gradle/caches/transforms-4/5e574469dee1500aa54688128154aa15/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-components:16.1.0] /home/smile/.gradle/caches/transforms-4/2d14c8f6312738e75458a1ddec4f1da5/transformed/jetified-firebase-components-16.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /home/smile/.gradle/caches/transforms-4/b6cf4786c50b51e393fe45b3fec6abf3/transformed/jetified-firebase-encoders-json-18.0.0/AndroidManifest.xml:15:1-23:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/smile/.gradle/caches/transforms-4/f45ee7ec01407f7dc7554a11f59e6893/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/smile/.gradle/caches/transforms-4/cbd14833241090b2eabc1955c46143e9/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /home/smile/.gradle/caches/transforms-4/b465d7c7f9d62530db641529fff7b573/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/smile/.gradle/caches/transforms-4/ff3f7c37ef22c714a0f402766fa0d22e/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.alphacephei:vosk-android:0.3.47] /home/smile/.gradle/caches/transforms-4/5d211b30aa54ce811b82b0fee5e5cbd7/transformed/jetified-vosk-android-0.3.47/AndroidManifest.xml:2:1-7:12
+MERGED from [net.java.dev.jna:jna:5.13.0] /home/smile/.gradle/caches/transforms-4/69b8918be5cb78277a2f5ae737c06850/transformed/jetified-jna-5.13.0/AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/smile/.gradle/caches/transforms-4/aed8d9ae3f78f1c09e2831c46eaaf2f3/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:2:1-9:12
+	package
+		INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.CAMERA
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:5:5-65
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:5:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:6:5-71
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:6:22-68
+uses-permission#android.permission.INTERNET
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:26:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:26:5-67
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:7:22-64
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:8:5-107
+	android:maxSdkVersion
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:8:79-105
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:8:22-78
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:9:5-106
+	android:maxSdkVersion
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:9:78-104
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:9:22-77
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:10:5-77
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:10:22-74
+uses-permission#android.permission.VIBRATE
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:11:5-66
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:11:22-63
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:12:5-76
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:12:22-73
+uses-permission#android.permission.MANAGE_EXTERNAL_STORAGE
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:13:5-14:40
+	tools:ignore
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:14:9-37
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:13:22-79
+uses-feature#android.hardware.camera
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:16:5-84
+	android:required
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:16:58-81
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:16:19-57
+application
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:18:5-45:19
+INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:18:5-45:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] /home/smile/.gradle/caches/transforms-4/e7579b7a170e3635cbf9da5db593f945/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.3.4] /home/smile/.gradle/caches/transforms-4/e7579b7a170e3635cbf9da5db593f945/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:23:5-34:19
+MERGED from [com.google.android.material:material:1.12.0] /home/smile/.gradle/caches/transforms-4/2bbfecf26a4cdbd64a2503844f6fec34/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /home/smile/.gradle/caches/transforms-4/2bbfecf26a4cdbd64a2503844f6fec34/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/smile/.gradle/caches/transforms-4/60115bed8ac82bdc3bcf249503df4a09/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/smile/.gradle/caches/transforms-4/60115bed8ac82bdc3bcf249503df4a09/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] /home/smile/.gradle/caches/transforms-4/d3924aa84bb1bc8445462020acf175c4/transformed/jetified-play-services-mlkit-text-recognition-common-19.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] /home/smile/.gradle/caches/transforms-4/d3924aa84bb1bc8445462020acf175c4/transformed/jetified-play-services-mlkit-text-recognition-common-19.0.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/smile/.gradle/caches/transforms-4/1cd58120d70823219057d03eb33165cb/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/smile/.gradle/caches/transforms-4/1cd58120d70823219057d03eb33165cb/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/smile/.gradle/caches/transforms-4/02d296a32fd1e53566a4d62c7b321fd9/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/smile/.gradle/caches/transforms-4/02d296a32fd1e53566a4d62c7b321fd9/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /home/smile/.gradle/caches/transforms-4/07cc5232b6908e7be2b28567f969f507/transformed/jetified-play-services-tasks-18.0.2/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /home/smile/.gradle/caches/transforms-4/07cc5232b6908e7be2b28567f969f507/transformed/jetified-play-services-tasks-18.0.2/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /home/smile/.gradle/caches/transforms-4/b316f4a099e677d9c05aa15887ad10c7/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /home/smile/.gradle/caches/transforms-4/b316f4a099e677d9c05aa15887ad10c7/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.2] /home/smile/.gradle/caches/transforms-4/c474fe68a3a4d72b5dd8e4babc1884c9/transformed/jetified-lifecycle-process-2.8.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.2] /home/smile/.gradle/caches/transforms-4/c474fe68a3a4d72b5dd8e4babc1884c9/transformed/jetified-lifecycle-process-2.8.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:25:5-39:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/smile/.gradle/caches/transforms-4/ed2c1c216d9d5d503effbaa783ccd82f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/smile/.gradle/caches/transforms-4/ed2c1c216d9d5d503effbaa783ccd82f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/smile/.gradle/caches/transforms-4/9b1137ee530b2ec57888bb12abf9aac8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/smile/.gradle/caches/transforms-4/9b1137ee530b2ec57888bb12abf9aac8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/smile/.gradle/caches/transforms-4/aed8d9ae3f78f1c09e2831c46eaaf2f3/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/smile/.gradle/caches/transforms-4/aed8d9ae3f78f1c09e2831c46eaaf2f3/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:7:5-20
+	android:extractNativeLibs
+		INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:24:9-35
+	android:label
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:20:9-38
+	android:roundIcon
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:22:9-54
+	android:largeHeap
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:25:9-33
+	android:icon
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:21:9-43
+	android:allowBackup
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:19:9-35
+	android:theme
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:23:9-49
+activity#com.blindassist.app.SplashActivity
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:28:9-37:20
+	android:screenOrientation
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:31:13-49
+	android:exported
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:30:13-36
+	android:theme
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:32:13-60
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:29:13-43
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:33:13-36:29
+action#android.intent.action.MAIN
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:34:17-69
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:34:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:35:17-77
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:35:27-74
+activity#com.blindassist.app.MainActivity
+ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:39:9-43:58
+	android:screenOrientation
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:42:13-49
+	android:windowSoftInputMode
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:43:13-55
+	android:exported
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml:40:13-41
+uses-sdk
+INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml
+INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.3.2] /home/smile/.gradle/caches/transforms-4/e41446a5553c4a41f255884ce2cdad5b/transformed/jetified-viewbinding-8.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.3.2] /home/smile/.gradle/caches/transforms-4/e41446a5553c4a41f255884ce2cdad5b/transformed/jetified-viewbinding-8.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.4] /home/smile/.gradle/caches/transforms-4/ab151fe3a5fa2b02a2acb32f8742483a/transformed/jetified-camera-video-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.3.4] /home/smile/.gradle/caches/transforms-4/ab151fe3a5fa2b02a2acb32f8742483a/transformed/jetified-camera-video-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] /home/smile/.gradle/caches/transforms-4/32417740115e2809bafcc96f22cfb1aa/transformed/jetified-camera-view-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.3.4] /home/smile/.gradle/caches/transforms-4/32417740115e2809bafcc96f22cfb1aa/transformed/jetified-camera-view-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] /home/smile/.gradle/caches/transforms-4/3ea912e9a3f7786cb11dd8ed62d62da3/transformed/jetified-camera-lifecycle-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.3.4] /home/smile/.gradle/caches/transforms-4/3ea912e9a3f7786cb11dd8ed62d62da3/transformed/jetified-camera-lifecycle-1.3.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] /home/smile/.gradle/caches/transforms-4/e7579b7a170e3635cbf9da5db593f945/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.3.4] /home/smile/.gradle/caches/transforms-4/e7579b7a170e3635cbf9da5db593f945/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.material:material:1.12.0] /home/smile/.gradle/caches/transforms-4/2bbfecf26a4cdbd64a2503844f6fec34/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /home/smile/.gradle/caches/transforms-4/2bbfecf26a4cdbd64a2503844f6fec34/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/smile/.gradle/caches/transforms-4/60115bed8ac82bdc3bcf249503df4a09/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/smile/.gradle/caches/transforms-4/60115bed8ac82bdc3bcf249503df4a09/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/smile/.gradle/caches/transforms-4/59cfed9065616eebf848206912a1b54e/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/smile/.gradle/caches/transforms-4/59cfed9065616eebf848206912a1b54e/transformed/jetified-appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/smile/.gradle/caches/transforms-4/8cb1cffd669f907fc490cf79357021e2/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/smile/.gradle/caches/transforms-4/8cb1cffd669f907fc490cf79357021e2/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/smile/.gradle/caches/transforms-4/2b6e334c4a7439dd683c860f7adc5402/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/smile/.gradle/caches/transforms-4/2b6e334c4a7439dd683c860f7adc5402/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.0] /home/smile/.gradle/caches/transforms-4/d90e391e51cb53b7f5d90b898850dce8/transformed/jetified-play-services-mlkit-text-recognition-19.0.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition:19.0.0] /home/smile/.gradle/caches/transforms-4/d90e391e51cb53b7f5d90b898850dce8/transformed/jetified-play-services-mlkit-text-recognition-19.0.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] /home/smile/.gradle/caches/transforms-4/d3924aa84bb1bc8445462020acf175c4/transformed/jetified-play-services-mlkit-text-recognition-common-19.0.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] /home/smile/.gradle/caches/transforms-4/d3924aa84bb1bc8445462020acf175c4/transformed/jetified-play-services-mlkit-text-recognition-common-19.0.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/smile/.gradle/caches/transforms-4/1cd58120d70823219057d03eb33165cb/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/smile/.gradle/caches/transforms-4/1cd58120d70823219057d03eb33165cb/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/smile/.gradle/caches/transforms-4/02d296a32fd1e53566a4d62c7b321fd9/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /home/smile/.gradle/caches/transforms-4/02d296a32fd1e53566a4d62c7b321fd9/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.mlkit:vision-interfaces:16.2.0] /home/smile/.gradle/caches/transforms-4/4fe0a0187e656480b448937422bd177d/transformed/jetified-vision-interfaces-16.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.2.0] /home/smile/.gradle/caches/transforms-4/4fe0a0187e656480b448937422bd177d/transformed/jetified-vision-interfaces-16.2.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /home/smile/.gradle/caches/transforms-4/07cc5232b6908e7be2b28567f969f507/transformed/jetified-play-services-tasks-18.0.2/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.2] /home/smile/.gradle/caches/transforms-4/07cc5232b6908e7be2b28567f969f507/transformed/jetified-play-services-tasks-18.0.2/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /home/smile/.gradle/caches/transforms-4/b316f4a099e677d9c05aa15887ad10c7/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.1.0] /home/smile/.gradle/caches/transforms-4/b316f4a099e677d9c05aa15887ad10c7/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.5.4] /home/smile/.gradle/caches/transforms-4/cdd21f7c58ab0617af64de2dc4916573/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/smile/.gradle/caches/transforms-4/cdd21f7c58ab0617af64de2dc4916573/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/smile/.gradle/caches/transforms-4/a084b1217b0734cc9192cb36e19546cf/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/smile/.gradle/caches/transforms-4/a084b1217b0734cc9192cb36e19546cf/transformed/jetified-emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.activity:activity:1.8.0] /home/smile/.gradle/caches/transforms-4/98e620f3969f9c50843ea26e7264b2b0/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /home/smile/.gradle/caches/transforms-4/98e620f3969f9c50843ea26e7264b2b0/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/smile/.gradle/caches/transforms-4/a7d8d44b19786737a4eddcdbd01477dd/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/smile/.gradle/caches/transforms-4/a7d8d44b19786737a4eddcdbd01477dd/transformed/jetified-core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/smile/.gradle/caches/transforms-4/19f370b9f0843724b3744db3dee1963f/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/smile/.gradle/caches/transforms-4/19f370b9f0843724b3744db3dee1963f/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/smile/.gradle/caches/transforms-4/26624347109e273ee8a5ce5f3b441b6f/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/smile/.gradle/caches/transforms-4/26624347109e273ee8a5ce5f3b441b6f/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /home/smile/.gradle/caches/transforms-4/1a1a6e5658a432de351dbe43ba11625c/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/smile/.gradle/caches/transforms-4/1a1a6e5658a432de351dbe43ba11625c/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/smile/.gradle/caches/transforms-4/047a3ee85b9a27751a4c558a9a55626a/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/smile/.gradle/caches/transforms-4/047a3ee85b9a27751a4c558a9a55626a/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/smile/.gradle/caches/transforms-4/c97ff0c94f39f9286e537ee16dae2918/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/smile/.gradle/caches/transforms-4/c97ff0c94f39f9286e537ee16dae2918/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/smile/.gradle/caches/transforms-4/1a7d0f2b9c8c6709bae10d337255849a/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/smile/.gradle/caches/transforms-4/1a7d0f2b9c8c6709bae10d337255849a/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/smile/.gradle/caches/transforms-4/9c930bb34ef2c5970636cbb839ffd4f8/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/smile/.gradle/caches/transforms-4/9c930bb34ef2c5970636cbb839ffd4f8/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/smile/.gradle/caches/transforms-4/b6bc61d428ea67c6444c535f9813eb24/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/smile/.gradle/caches/transforms-4/b6bc61d428ea67c6444c535f9813eb24/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/smile/.gradle/caches/transforms-4/45e25018a9922164e73496574d2d6895/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/smile/.gradle/caches/transforms-4/45e25018a9922164e73496574d2d6895/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/smile/.gradle/caches/transforms-4/a70605bf3aeccfb2af249447cb25946b/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/smile/.gradle/caches/transforms-4/a70605bf3aeccfb2af249447cb25946b/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/smile/.gradle/caches/transforms-4/cbaaa9967793dbbb908e9c81485da103/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/smile/.gradle/caches/transforms-4/cbaaa9967793dbbb908e9c81485da103/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/smile/.gradle/caches/transforms-4/bba0cc786859ea5a98b6b40b5a5b8fb3/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/smile/.gradle/caches/transforms-4/bba0cc786859ea5a98b6b40b5a5b8fb3/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.2] /home/smile/.gradle/caches/transforms-4/c877ac5427096b87a441db803fc69f7f/transformed/lifecycle-viewmodel-2.8.2/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.2] /home/smile/.gradle/caches/transforms-4/c877ac5427096b87a441db803fc69f7f/transformed/lifecycle-viewmodel-2.8.2/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.2] /home/smile/.gradle/caches/transforms-4/8f6e02c11ccf9bc98f7a9bc014fc56d1/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.2] /home/smile/.gradle/caches/transforms-4/8f6e02c11ccf9bc98f7a9bc014fc56d1/transformed/jetified-lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.2] /home/smile/.gradle/caches/transforms-4/e85f41b6de1dd5f92242aa126a021541/transformed/jetified-lifecycle-livedata-core-ktx-2.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.2] /home/smile/.gradle/caches/transforms-4/e85f41b6de1dd5f92242aa126a021541/transformed/jetified-lifecycle-livedata-core-ktx-2.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.2] /home/smile/.gradle/caches/transforms-4/a588d64f25d432b7e506c4376e9b3c24/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.2] /home/smile/.gradle/caches/transforms-4/a588d64f25d432b7e506c4376e9b3c24/transformed/jetified-lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.2] /home/smile/.gradle/caches/transforms-4/7112885cfcd74fb5d8c23b1801039002/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.2] /home/smile/.gradle/caches/transforms-4/7112885cfcd74fb5d8c23b1801039002/transformed/jetified-lifecycle-viewmodel-savedstate-2.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.2] /home/smile/.gradle/caches/transforms-4/c474fe68a3a4d72b5dd8e4babc1884c9/transformed/jetified-lifecycle-process-2.8.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.2] /home/smile/.gradle/caches/transforms-4/c474fe68a3a4d72b5dd8e4babc1884c9/transformed/jetified-lifecycle-process-2.8.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.2] /home/smile/.gradle/caches/transforms-4/2b58c161e6d3e97d6e5c755dff565f70/transformed/lifecycle-livedata-core-2.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.2] /home/smile/.gradle/caches/transforms-4/2b58c161e6d3e97d6e5c755dff565f70/transformed/lifecycle-livedata-core-2.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.2] /home/smile/.gradle/caches/transforms-4/ff9982fffafe853f3a3b83a4d6be43df/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.2] /home/smile/.gradle/caches/transforms-4/ff9982fffafe853f3a3b83a4d6be43df/transformed/jetified-lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.2] /home/smile/.gradle/caches/transforms-4/6138f6af410ad37caa37a8f813b257f3/transformed/lifecycle-livedata-2.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.2] /home/smile/.gradle/caches/transforms-4/6138f6af410ad37caa37a8f813b257f3/transformed/lifecycle-livedata-2.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/smile/.gradle/caches/transforms-4/64eec7073e74ef91746a7b42b0954ba8/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/smile/.gradle/caches/transforms-4/64eec7073e74ef91746a7b42b0954ba8/transformed/jetified-annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.mediapipe:tasks-vision:0.10.14] /home/smile/.gradle/caches/transforms-4/d6937b651e050e023127a647f83a099f/transformed/jetified-tasks-vision-0.10.14/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mediapipe:tasks-vision:0.10.14] /home/smile/.gradle/caches/transforms-4/d6937b651e050e023127a647f83a099f/transformed/jetified-tasks-vision-0.10.14/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/smile/.gradle/caches/transforms-4/4c3c0ff2d769ed4964db8492eb4b107c/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/smile/.gradle/caches/transforms-4/4c3c0ff2d769ed4964db8492eb4b107c/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/smile/.gradle/caches/transforms-4/556846f7a419e7b8fa806a9efc68737b/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/smile/.gradle/caches/transforms-4/556846f7a419e7b8fa806a9efc68737b/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.mediapipe:tasks-core:0.10.14] /home/smile/.gradle/caches/transforms-4/127e5e74cb28110b19efcb05f879aef1/transformed/jetified-tasks-core-0.10.14/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.mediapipe:tasks-core:0.10.14] /home/smile/.gradle/caches/transforms-4/127e5e74cb28110b19efcb05f879aef1/transformed/jetified-tasks-core-0.10.14/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:3.0.0] /home/smile/.gradle/caches/transforms-4/d6c25baf88f190fab8a81bd2e301d6a9/transformed/jetified-transport-api-3.0.0/AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:3.0.0] /home/smile/.gradle/caches/transforms-4/d6c25baf88f190fab8a81bd2e301d6a9/transformed/jetified-transport-api-3.0.0/AndroidManifest.xml:18:5-20:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] /home/smile/.gradle/caches/transforms-4/99771f07a39d3908c50df975711c63a6/transformed/exifinterface-1.3.2/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.2] /home/smile/.gradle/caches/transforms-4/99771f07a39d3908c50df975711c63a6/transformed/exifinterface-1.3.2/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/smile/.gradle/caches/transforms-4/b504f499dde36a0f1761d70f99697d4b/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/smile/.gradle/caches/transforms-4/b504f499dde36a0f1761d70f99697d4b/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/smile/.gradle/caches/transforms-4/ed2c1c216d9d5d503effbaa783ccd82f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/smile/.gradle/caches/transforms-4/ed2c1c216d9d5d503effbaa783ccd82f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/smile/.gradle/caches/transforms-4/9b1137ee530b2ec57888bb12abf9aac8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/smile/.gradle/caches/transforms-4/9b1137ee530b2ec57888bb12abf9aac8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/smile/.gradle/caches/transforms-4/5e574469dee1500aa54688128154aa15/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/smile/.gradle/caches/transforms-4/5e574469dee1500aa54688128154aa15/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] /home/smile/.gradle/caches/transforms-4/2d14c8f6312738e75458a1ddec4f1da5/transformed/jetified-firebase-components-16.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] /home/smile/.gradle/caches/transforms-4/2d14c8f6312738e75458a1ddec4f1da5/transformed/jetified-firebase-components-16.1.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /home/smile/.gradle/caches/transforms-4/b6cf4786c50b51e393fe45b3fec6abf3/transformed/jetified-firebase-encoders-json-18.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:18.0.0] /home/smile/.gradle/caches/transforms-4/b6cf4786c50b51e393fe45b3fec6abf3/transformed/jetified-firebase-encoders-json-18.0.0/AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/smile/.gradle/caches/transforms-4/f45ee7ec01407f7dc7554a11f59e6893/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/smile/.gradle/caches/transforms-4/f45ee7ec01407f7dc7554a11f59e6893/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/smile/.gradle/caches/transforms-4/cbd14833241090b2eabc1955c46143e9/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/smile/.gradle/caches/transforms-4/cbd14833241090b2eabc1955c46143e9/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/smile/.gradle/caches/transforms-4/b465d7c7f9d62530db641529fff7b573/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/smile/.gradle/caches/transforms-4/b465d7c7f9d62530db641529fff7b573/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/smile/.gradle/caches/transforms-4/ff3f7c37ef22c714a0f402766fa0d22e/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/smile/.gradle/caches/transforms-4/ff3f7c37ef22c714a0f402766fa0d22e/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [com.alphacephei:vosk-android:0.3.47] /home/smile/.gradle/caches/transforms-4/5d211b30aa54ce811b82b0fee5e5cbd7/transformed/jetified-vosk-android-0.3.47/AndroidManifest.xml:5:5-44
+MERGED from [com.alphacephei:vosk-android:0.3.47] /home/smile/.gradle/caches/transforms-4/5d211b30aa54ce811b82b0fee5e5cbd7/transformed/jetified-vosk-android-0.3.47/AndroidManifest.xml:5:5-44
+MERGED from [net.java.dev.jna:jna:5.13.0] /home/smile/.gradle/caches/transforms-4/69b8918be5cb78277a2f5ae737c06850/transformed/jetified-jna-5.13.0/AndroidManifest.xml:7:5-47
+MERGED from [net.java.dev.jna:jna:5.13.0] /home/smile/.gradle/caches/transforms-4/69b8918be5cb78277a2f5ae737c06850/transformed/jetified-jna-5.13.0/AndroidManifest.xml:7:5-47
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/smile/.gradle/caches/transforms-4/aed8d9ae3f78f1c09e2831c46eaaf2f3/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] /home/smile/.gradle/caches/transforms-4/aed8d9ae3f78f1c09e2831c46eaaf2f3/transformed/jetified-image-1.0.0-beta1/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml
+		MERGED from /home/smile/Downloads/Projects_school/PC IDEIA/BlindAssist/app/src/main/AndroidManifest.xml
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.3.4] /home/smile/.gradle/caches/transforms-4/e7579b7a170e3635cbf9da5db593f945/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.3.4] /home/smile/.gradle/caches/transforms-4/e7579b7a170e3635cbf9da5db593f945/transformed/jetified-camera-core-1.3.4/AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.3.4] /home/smile/.gradle/caches/transforms-4/699dd8892c55a6cb71c14204e3c750db/transformed/jetified-camera-camera2-1.3.4/AndroidManifest.xml:31:17-103
+service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService
+ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] /home/smile/.gradle/caches/transforms-4/d3924aa84bb1bc8445462020acf175c4/transformed/jetified-play-services-mlkit-text-recognition-common-19.0.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/smile/.gradle/caches/transforms-4/1cd58120d70823219057d03eb33165cb/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] /home/smile/.gradle/caches/transforms-4/1cd58120d70823219057d03eb33165cb/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:15:9-23:19
+MERGED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:15:9-23:19
+	android:exported
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] /home/smile/.gradle/caches/transforms-4/d3924aa84bb1bc8445462020acf175c4/transformed/jetified-play-services-mlkit-text-recognition-common-19.0.0/AndroidManifest.xml:11:13-37
+	tools:targetApi
+		ADDED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:19:13-32
+	android:directBootAware
+		ADDED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:17:13-43
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] /home/smile/.gradle/caches/transforms-4/d3924aa84bb1bc8445462020acf175c4/transformed/jetified-play-services-mlkit-text-recognition-common-19.0.0/AndroidManifest.xml:10:13-91
+meta-data#com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar
+ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] /home/smile/.gradle/caches/transforms-4/d3924aa84bb1bc8445462020acf175c4/transformed/jetified-play-services-mlkit-text-recognition-common-19.0.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] /home/smile/.gradle/caches/transforms-4/d3924aa84bb1bc8445462020acf175c4/transformed/jetified-play-services-mlkit-text-recognition-common-19.0.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] /home/smile/.gradle/caches/transforms-4/d3924aa84bb1bc8445462020acf175c4/transformed/jetified-play-services-mlkit-text-recognition-common-19.0.0/AndroidManifest.xml:13:17-114
+meta-data#com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar
+ADDED from [com.google.mlkit:vision-common:17.3.0] /home/smile/.gradle/caches/transforms-4/1cd58120d70823219057d03eb33165cb/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.mlkit:vision-common:17.3.0] /home/smile/.gradle/caches/transforms-4/1cd58120d70823219057d03eb33165cb/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.mlkit:vision-common:17.3.0] /home/smile/.gradle/caches/transforms-4/1cd58120d70823219057d03eb33165cb/transformed/jetified-vision-common-17.3.0/AndroidManifest.xml:13:17-124
+provider#com.google.mlkit.common.internal.MlKitInitProvider
+ADDED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:9:9-13:38
+	android:authorities
+		ADDED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:11:13-69
+	android:exported
+		ADDED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:12:13-37
+	android:initOrder
+		ADDED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:13:13-35
+	android:name
+		ADDED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:10:13-78
+meta-data#com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar
+ADDED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.mlkit:common:18.8.0] /home/smile/.gradle/caches/transforms-4/009707c67b3d934034ae23ee19995684/transformed/jetified-common-18.8.0/AndroidManifest.xml:21:17-120
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/smile/.gradle/caches/transforms-4/02d296a32fd1e53566a4d62c7b321fd9/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/smile/.gradle/caches/transforms-4/02d296a32fd1e53566a4d62c7b321fd9/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/smile/.gradle/caches/transforms-4/02d296a32fd1e53566a4d62c7b321fd9/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /home/smile/.gradle/caches/transforms-4/02d296a32fd1e53566a4d62c7b321fd9/transformed/jetified-play-services-base-18.1.0/AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.1.0] /home/smile/.gradle/caches/transforms-4/b316f4a099e677d9c05aa15887ad10c7/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] /home/smile/.gradle/caches/transforms-4/b316f4a099e677d9c05aa15887ad10c7/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.1.0] /home/smile/.gradle/caches/transforms-4/b316f4a099e677d9c05aa15887ad10c7/transformed/jetified-play-services-basement-18.1.0/AndroidManifest.xml:22:13-58
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.2] /home/smile/.gradle/caches/transforms-4/c474fe68a3a4d72b5dd8e4babc1884c9/transformed/jetified-lifecycle-process-2.8.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.2] /home/smile/.gradle/caches/transforms-4/c474fe68a3a4d72b5dd8e4babc1884c9/transformed/jetified-lifecycle-process-2.8.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/smile/.gradle/caches/transforms-4/9b1137ee530b2ec57888bb12abf9aac8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/smile/.gradle/caches/transforms-4/9b1137ee530b2ec57888bb12abf9aac8/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/smile/.gradle/caches/transforms-4/8fa67e3f79367843d18e73c76e0e167b/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.blindassist.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.blindassist.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/smile/.gradle/caches/transforms-4/977f06a6b0b1cbe9a737a9134def6fd7/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.2] /home/smile/.gradle/caches/transforms-4/c474fe68a3a4d72b5dd8e4babc1884c9/transformed/jetified-lifecycle-process-2.8.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.2] /home/smile/.gradle/caches/transforms-4/c474fe68a3a4d72b5dd8e4babc1884c9/transformed/jetified-lifecycle-process-2.8.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.2] /home/smile/.gradle/caches/transforms-4/c474fe68a3a4d72b5dd8e4babc1884c9/transformed/jetified-lifecycle-process-2.8.2/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/smile/.gradle/caches/transforms-4/169d9d6eb2c29320c8b8cfdba9a3f58e/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:25:22-76
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:30:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:32:13-34:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:34:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:3.1.0] /home/smile/.gradle/caches/transforms-4/c0430787c543e36a7afa9b94420e735e/transformed/jetified-transport-backend-cct-3.1.0/AndroidManifest.xml:33:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:3.1.0] /home/smile/.gradle/caches/transforms-4/7bd4a57eabda07f3faa2ab249134b017/transformed/jetified-transport-runtime-3.1.0/AndroidManifest.xml:33:13-132

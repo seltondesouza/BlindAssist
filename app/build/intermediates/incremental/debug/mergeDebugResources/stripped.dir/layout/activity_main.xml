@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- Camera preview -->
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Ripple rings overlay (shown while holding) -->
+    <FrameLayout
+        android:id="@+id/rippleOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="invisible"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <View android:id="@+id/ring1"
+            android:layout_width="120dp" android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:background="@drawable/ring_white"
+            android:alpha="0" />
+
+        <View android:id="@+id/ring2"
+            android:layout_width="120dp" android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:background="@drawable/ring_white"
+            android:alpha="0" />
+
+        <View android:id="@+id/ring3"
+            android:layout_width="120dp" android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:background="@drawable/ring_white"
+            android:alpha="0" />
+
+        <!-- Center mic indicator -->
+        <ImageView
+            android:id="@+id/micCenter"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_mic"
+            android:alpha="0.9" />
+
+    </FrameLayout>
+
+    <!-- Top bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="24dp"
+        android:background="#E5000000"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <View
+            android:id="@+id/statusDot"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/dot_grey"
+            android:layout_marginEnd="12dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="LILY — ASSISTENTE"
+            android:textColor="#FFFFFF"
+            android:textSize="13sp"
+            android:letterSpacing="0.18"
+            android:fontFamily="sans-serif-light" />
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_logo"
+            android:alpha="0.6" />
+
+    </LinearLayout>
+
+    <!-- Navigation banner -->
+    <TextView
+        android:id="@+id/navBanner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#CC000000"
+        android:paddingVertical="10dp"
+        android:paddingHorizontal="24dp"
+        android:textColor="#AAAAAA"
+        android:textSize="12sp"
+        android:letterSpacing="0.06"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginTop="56dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Bottom status panel -->
+    <LinearLayout
+        android:id="@+id/bottomPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:background="#E8000000"
+        android:paddingTop="20dp"
+        android:paddingBottom="36dp"
+        android:paddingHorizontal="28dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:lineSpacingMultiplier="1.45"
+            android:gravity="center"
+            android:minLines="2"
+            android:layout_marginBottom="18dp"
+            android:text="Iniciando…" />
+
+        <!-- Hold hint -->
+        <TextView
+            android:id="@+id/holdHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DIGA &quot;LILY&quot; PARA ATIVAR"
+            android:textColor="#444444"
+            android:textSize="10sp"
+            android:letterSpacing="0.12" />
+
+    </LinearLayout>
+
+    <!-- Setup panel -->
+    <LinearLayout
+        android:id="@+id/setupPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#F2000000"
+        android:padding="28dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CHAVE DE API"
+            android:textColor="#FFFFFF"
+            android:textSize="11sp"
+            android:letterSpacing="0.2"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Obtenha gratuitamente em console.groq.com"
+            android:textColor="#555555"
+            android:textSize="13sp"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/apiKeyInput"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="gsk_..."
+            android:textColor="#FFFFFF"
+            android:textColorHint="#444444"
+            android:background="@drawable/input_border"
+            android:paddingHorizontal="16dp"
+            android:inputType="textPassword"
+            android:textSize="14sp"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/saveKeyButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="SALVAR E INICIAR"
+            android:backgroundTint="#FFFFFF"
+            android:textColor="#000000"
+            android:textSize="11sp"
+            android:letterSpacing="0.12"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <!-- Center block: logo + name -->
+    <LinearLayout
+        android:id="@+id/centerBlock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:alpha="0"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/logo"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:src="@drawable/ic_logo"
+            android:layout_marginBottom="32dp" />
+
+        <TextView
+            android:id="@+id/appTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PROJECTO"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            android:letterSpacing="0.25"
+            android:fontFamily="sans-serif-thin" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CEGO"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            android:letterSpacing="0.35"
+            android:fontFamily="sans-serif-light"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Divider line -->
+        <View
+            android:layout_width="40dp"
+            android:layout_height="1dp"
+            android:background="#333333"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="I . A"
+            android:textColor="#555555"
+            android:textSize="11sp"
+            android:letterSpacing="0.5" />
+
+    </LinearLayout>
+
+    <!-- Bottom: team credits -->
+    <LinearLayout
+        android:id="@+id/teamBlock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:alpha="0"
+        android:paddingBottom="48dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CRIADO POR"
+            android:textColor="#333333"
+            android:textSize="10sp"
+            android:letterSpacing="0.3"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Selton de Souza"
+            android:textColor="#AAAAAA"
+            android:textSize="13sp"
+            android:letterSpacing="0.05"
+            android:layout_marginBottom="5dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Joel Santos"
+            android:textColor="#888888"
+            android:textSize="13sp"
+            android:letterSpacing="0.05"
+            android:layout_marginBottom="5dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mamadi Cassamá"
+            android:textColor="#888888"
+            android:textSize="13sp"
+            android:letterSpacing="0.05"
+            android:layout_marginBottom="5dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mariana Moreira"
+            android:textColor="#888888"
+            android:textSize="13sp"
+            android:letterSpacing="0.05"
+            android:layout_marginBottom="14dp" />
+
+        <View
+            android:layout_width="24dp"
+            android:layout_height="1dp"
+            android:background="#222222" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
